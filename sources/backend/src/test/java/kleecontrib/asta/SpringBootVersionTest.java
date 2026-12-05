@@ -8,7 +8,7 @@ import static org.assertj.core.api.Assertions.assertThat;
 class SpringBootVersionTest {
 
     @Test
-    void usesSpringBoot41() {
-        assertThat(SpringBootVersion.getVersion()).startsWith("4.1.");
+    void usesSpringBoot42() {
+        assertThat(SpringBootVersion.getVersion()).startsWith("4.2.");
     }
 }
